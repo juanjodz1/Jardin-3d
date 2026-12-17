@@ -2,12 +2,14 @@
 
 Un jardín en primera persona hecho con [Three.js](https://threejs.org/): ocho parcelas de flores alrededor de una plaza con fuente, para recorrer a pie desde el navegador del móvil o del ordenador.
 
-Ábrelo en vivo: https://claude.ai/artifact/RQPwKPLf8STxo3X482NGd8
+Ábrelo en vivo: https://juanjodz1.github.io/Jardin-3d/
+
+También está publicado en Claude: https://claude.ai/artifact/RQPwKPLf8STxo3X482NGd8
 
 ## Qué tiene
 
 - **Ocho parcelas:** campo de tulipanes, girasoles y lavanda, prado silvestre, estanque con lotos y peces koi, rosaleda, rincón tropical, lirios y hortensias, dalias y camelias.
-- **Tu ramo:** toca una flor, pulsa «Añadir a mi ramo» y ármalo con una dedicatoria. El botón «Enviar este ramo» genera un enlace (`#ramo-…`) que abre el mismo ramo a quien lo reciba.
+- **Tu ramo:** toca una flor, pulsa «Añadir a mi ramo» y ármalo con una dedicatoria. El botón «Enviar este ramo» genera un enlace a esta página de GitHub Pages (`#ramo-…`) que abre el mismo ramo a quien lo reciba. La dirección está en `JARDIN.enlace`, dentro de `build.js`.
 - **Paseo automático** por todas las parcelas y **mapa** para ir caminando a cada una.
 - **Día, atardecer y noche:** farolas que se encienden una a una, luciérnagas, fuente iluminada y estrellas fugaces.
 - **Clima:** lluvia con charcos, o viento con pétalos de cerezo.

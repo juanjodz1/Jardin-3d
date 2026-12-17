@@ -61,7 +61,7 @@ JARDIN.invernadero={nombre:'El invernadero secreto',texto:'Un rincón escondido 
  nota:'Llegaste hasta el rincón más escondido. Este jardín también es tuyo: vuelve cuando quieras.',
  items:[L('Orquídea azul','calma profunda','orquidea',['#1f2f7a','#6f86e8','#d6deff','#2a2a8a']),L('Orquídea dorada','fortuna','orquidea',['#8a5a08','#f2c23a','#fff2b8','#b04a10']),
   L('Magnolia','nobleza y dulzura','magnolia',['#a8326b','#f1b9d1','#fff6f8']),L('Clavel rosado','cariño que no se olvida','clavel',['#a0234f','#f27aa3','#ffd6e4'])]};
-JARDIN.enlace='https://claude.ai/artifact/RQPwKPLf8STxo3X482NGd8';
+JARDIN.enlace='https://juanjodz1.github.io/Jardin-3d/';
 const lib=fs.readFileSync(__dirname+'/lib.js','utf8');
 let t=fs.readFileSync(__dirname+'/jardin3d_tpl.html','utf8');
 const ramoTpl=fs.readFileSync(__dirname+'/template.html','utf8');
